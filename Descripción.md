@@ -1,4 +1,4 @@
-##  Sistema preventivo de mantenimiento de automotores
+##  Sistema preventivo de mantenimiento de automotores.
 
 
 El Sistema de Mantenimiento Preventivo Automotor es una solución de software diseñada para optimizar la gestión, planificación y control del mantenimiento preventivo de vehículos, tanto para talleres mecánicos como para empresas con flotas vehiculares.
