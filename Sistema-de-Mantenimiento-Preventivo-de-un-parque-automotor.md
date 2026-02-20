@@ -10,37 +10,3 @@ El SMPA es un **sistema de información web y móvil** que automatiza, centraliz
 
 ### Componentes del Sistema
 
-┌─────────────────────────────────────────────────────────┐
-│                  SMPA - ARQUITECTURA GENERAL            │
-├─────────────────────────────────────────────────────────┤
-│  ┌──────────────┐    ┌──────────────┐    ┌──────────┐  │
-│  │   WEB APP    │    │  APP MÓVIL   │    │ SENSORES │  │
-│  │  (React.js)  │    │(React Native)│    │   OBD    │  │
-│  │              │    │              │    │  (IoT)   │  │
-│  │  • Gerentes  │    │ • Conductores│    │          │  │
-│  │  • Supervisores    │ • Mecánicos  │    │ • Motor  │  │
-│  │  • Administradores │              │    │ • Frenos │  │
-│  └──────┬───────┘    └──────┬───────┘    └────┬─────┘  │
-│         │                   │                   │        │
-│         └───────────────────┼───────────────────┘        │
-│                             │                           │
-│                    ┌────────┴────────┐                  │
-│                    │   API REST      │                  │
-│                    │  (Node.js/Java) │                  │
-│                    │                 │                  │
-│                    │  • Autenticación│                  │
-│                    │  • Lógica de    │                  │
-│                    │    negocio      │                  │
-│                    │  • Integraciones│                  │
-│                    └────────┬────────┘                  │
-│                             │                           │
-│                    ┌────────┴────────┐                  │
-│                    │   BASE DE DATOS │                  │
-│                    │  (PostgreSQL)   │                  │
-│                    │                 │                  │
-│                    │  • Vehículos    │                  │
-│                    │  • Mantenimientos │                │
-│                    │  • Historial      │                │
-│                    │  • Alertas        │                │
-│                    └─────────────────┘                  │
-└─────────────────────────────────────────────────────────┘
