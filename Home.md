@@ -1,6 +1,6 @@
 # 1. Sistema de Mantenimiento Preventivo Automotor (SMPA)
 
-## 1.1 Presentación del Proyecto
+## Presentación del Proyecto
 
 El presente proyecto desarrolla el **Sistema de Mantenimiento Preventivo Automotor (SMPA)**, una solución de software integral diseñada para transformar la gestión de flotas vehiculares en empresas de transporte público, específicamente en el sector de servicios de taxi.
 
