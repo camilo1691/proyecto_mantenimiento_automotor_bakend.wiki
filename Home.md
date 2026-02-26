@@ -1,6 +1,4 @@
-# 1. Sistema de Mantenimiento Preventivo Automotor (SMPA)
-
-## Presentación del Proyecto
+# Sistema de Mantenimiento Preventivo Automotor (SMPA)
 
 El presente proyecto desarrolla el **Sistema de Mantenimiento Preventivo Automotor (SMPA)**, una solución de software integral diseñada para transformar la gestión de flotas vehiculares en empresas de transporte público, específicamente en el sector de servicios de taxi.
 
@@ -23,7 +21,7 @@ Su objetivo principal es anticipar las fallas mecánicas antes de que ocurran, p
 
 ## Contexto de la Empresa - TAXIS
 
-La empresa objeto de este proyecto sera una flota de **2,000 vehículos aprimadamente**, gestionando actualmente sus operaciones de mantenimiento mediante registros manuales en libretas y hojas de cálculo Excel desconectadas entre sí.
+La empresa objeto de este proyecto sera una flota de **2,000 vehículos aproximadamente**, gestionando actualmente sus operaciones de mantenimiento mediante registros manuales en libretas y hojas de cálculo Excel desconectadas entre sí.
 
 Este método tradicional ha generado una **fragmentación crítica de la información**, dificultando la toma de decisiones basada en datos reales y permitiendo que vehículos operen sin los controles preventivos necesarios.
 
@@ -48,42 +46,3 @@ El SMPA integrará cinco perfiles de usuario:
 - Dueños de taxi (modelo de arrendamiento o administración)  
 
 La solución estará disponible en equipos de cómputo para personal administrativo y técnico, mientras que los conductores interactuarán con la plataforma a través de sus dispositivos móviles personales, facilitando el registro de novedades y validación de información en tiempo real desde cualquier ubicación.
-
----
-
-## Stack Tecnológico Propuesto
-
-### Backend
-
-#### Opción A: Spring Boot (Recomendada)
-
-- Framework maduro y robusto del ecosistema Java  
-- Amplia documentación y comunidad de soporte  
-- Excelente para sistemas empresariales con alta transaccionalidad  
-- Integración nativa con bases de datos relacionales (PostgreSQL/MySQL)  
-- Seguridad JWT y OAuth2 implementadas de forma estándar  
-
-#### Opción B: Quarkus
-
-- Framework cloud-native con tiempos de arranque ultrarrápidos  
-- Optimizado para contenedores y arquitecturas microservicios  
-- Menor consumo de memoria RAM (ideal para escalabilidad futura)  
-- Compatibilidad con programación reactiva  
-
----
-
-### Frontend
-
-#### Opción A: React (Recomendada)
-
-- Biblioteca flexible con gran ecosistema de componentes (Material-UI, Ant Design)  
-- Ideal para interfaces dinámicas con muchos formularios y tablas de datos  
-- React Native disponible para futura app móvil de conductores  
-- Curva de aprendizaje moderada, ideal para equipos medianos  
-
-#### Opción B: Angular
-
-- Framework completo con arquitectura estructurada (MVC)  
-- TypeScript nativo con tipado estricto  
-- Ideal para equipos grandes que requieren estándares rígidos de código  
-- Componentes empresariales robustos (Angular Material)  
