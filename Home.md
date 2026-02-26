@@ -1,4 +1,4 @@
-# 1. INTRODUCCIÓN
+# 1. Sistema de Mantenimiento Preventivo Automotor (SMPA)
 
 ## 1.1 Presentación del Proyecto
 
