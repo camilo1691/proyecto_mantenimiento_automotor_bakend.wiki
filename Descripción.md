@@ -21,7 +21,7 @@ Este método tradicional, aunque funcional en etapas tempranas de crecimiento, h
 
 La ausencia de un sistema de control preventivo ha derivado en un patrón reactivo de gastos:
 
-- **Mantenimientos correctivos de emergencia**: Reparaciones urgentes que cuestan 3x a 5x más que una intervención preventiva programada
+- **Mantenimientos correctivos de emergencia**: Reparaciones urgentes que cuestan 3 a 5 veces más que una intervención preventiva programada
 - **Compras de repuestos sin planificación**: Adquisiciones bajo presión sin comparación de proveedores ni negociación de volúmenes
 - **Duplicidad de servicios**: Cambios de aceite o filtros realizados antes de tiempo por desconocimiento del último mantenimiento
 - **Falta de control de inventario**: Repuestos comprados y extraviados, o urgencias por stock inexistente
@@ -31,8 +31,8 @@ La ausencia de un sistema de control preventivo ha derivado en un patrón reacti
 ### C. Ausencia de Parámetros de Control Preventivo
 
 Actualmente **no existen alertas automatizadas** basadas en:
-- **Kilometraje acumulado** (ej: cambio de aceite cada 5,000 km)
-- **Tiempo de operación** (ej: revisión de frenos cada 6 meses)
+- **Kilometraje acumulado** (ej: cambio de aceite cada 3,000 km)
+- **Tiempo de operación** (ej: revisión de frenos cada 4 meses)
 - **Condiciones críticas** reportadas por conductores (ruidos, vibraciones, luces de tablero)
 
 Los vehículos operan hasta presentar fallas visibles, permitiendo que componentes menores degradados generen **daños catastróficos en sistemas mayores** (motor, transmisión, sistema de frenos).
@@ -53,7 +53,7 @@ En una flota de 2,000 taxis, cada vehículo fuera de servicio representa **pérd
 | Vehículos fuera de servicio por fallas imprevistas | 8-12% de la flota mensual | Pérdida promedio 720 millones en ingresos operativos mensuales |
 | Costo promedio por mantenimiento | $11 a $15 millones /vehículo/año | 40% más alto que el punto de referencia del sector |
 | Tiempo de resolución de averías | 3-10 días promedio | Descontento de conductores y clientes |
-| Tasa de accidentes por fallas mecánicas | De 10,399 accidentes de taxi en 2025 aproximadamente 259 son de este item| Riesgo legal y reputacional no cuantificado |
+| Tasa de accidentes por fallas mecánicas | De 10,399 aproximadamente 259 son de este item| Riesgo legal y reputacional no cuantificado |
 
 ## 2.4 Necesidad de una Solución Tecnológica
 
