@@ -44,7 +44,7 @@ La acumulación de las problemáticas anteriores ha provocado casos donde:
 - **Sistemas de frenos desgastados** han generado accidentes con pérdida del vehículo y responsabilidad legal
 - **Corrosión estructural no atendida** ha inutilizado unidades con menos de 5 años de operación
 
-En una flota de 2,000 taxis, cada vehículo fuera de servicio representa **pérdida diaria de ingresos** y costos de reposición que oscilan entre $15,000 - $25,000 USD por unidad.
+En una flota de 2,000 taxis, cada vehículo fuera de servicio representa **pérdida diaria de ingresos** y costos de reposición que oscilan entre $200,000 - $250,000 pesos por unidad.
 
 ## 2.3 Consecuencias Operativas y Económicas
 
