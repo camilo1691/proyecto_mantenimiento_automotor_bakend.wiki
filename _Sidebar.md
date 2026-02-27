@@ -1,5 +1,5 @@
 #### GENERALIDADES ####
-[Descripcion](Descripción)
+[Descripción](Descripcion)
 ***
 #### ANALISIS ####
 [Requerimientos](Requerimientos)
