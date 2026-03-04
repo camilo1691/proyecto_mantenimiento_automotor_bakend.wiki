@@ -1,7 +1,7 @@
 | ID | Módulo | Descripción | Tipo | Prioridad |
 |---|---|---|---|---|
-| RF-01 | Gestión de Flota | El sistema debe permitir registrar y centralizar la información completa de cada vehículo: placa, modelo, año, kilometraje, propietario, conductor asignado y estado operativo. | Funcional | Alta |
-| RF-02 | Mantenimiento Preventivo | El sistema debe generar alertas automáticas basadas en parámetros configurables: kilometraje acumulado (ej. cada 3,000 km), tiempo de operación (ej. cada 4 meses) y fechas de vencimiento de revisiones técnicas. | Funcional | Alta |
+| RF-01 | Gestión de Flota | El sistema debe permitir al usuario  registrar y centralizar la información completa de cada vehículo: placa, modelo, año, kilometraje, propietario, conductor asignado y estado operativo. | Funcional | Alta |
+| RF-02 | Mantenimiento Preventivo | El sistema debe generar alertas automáticas al usuario  basadas en parámetros configurables: kilometraje acumulado (ej. cada 3,000 km), tiempo de operación (ej. cada 4 meses) y fechas de vencimiento de revisiones técnicas. | Funcional | Alta |
 | RF-03 | Historial de Vehículos | El sistema debe mantener un historial completo e inalterable de todas las intervenciones por vehículo: mantenimientos, reparaciones, repuestos, costos y responsables, accesible desde cualquier punto de la organización. | Funcional | Alta |
 | RF-04 | Reporte de Novedades | El sistema debe proveer un canal digital móvil para que los conductores reporten novedades mecánicas (ruidos, vibraciones, luces de tablero) con trazabilidad y asignación automática al área de mantenimiento. | Funcional | Alta |
 | RF-05 | Control de Gastos | El sistema debe registrar y controlar todos los gastos de mantenimiento y repuestos, con flujos de aprobación jerárquica por montos, comparación de proveedores y generación de órdenes de trabajo. | Funcional | Alta |
