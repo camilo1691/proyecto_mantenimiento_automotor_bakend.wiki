@@ -6,9 +6,10 @@
 
 ***
 #### ANALISIS ####
-* [Alcance y Limitaciones](Alcance y Limitaciones)
+* [Alcance y Limitaciones](Alcance_y_Limitaciones)
 * [Requerimientos](Requerimientos)
 * [Historias Usuario](historias_usuario)
+
 ***
 #### DISEÑO ####
 *[Prototipo](Prototipo)
