@@ -26,8 +26,8 @@ Implementar el **módulo de Gestión de Inventario** que permita administrar un 
 ### **Objetivo 6: Transparencia con Dueños de Taxi mediante Portal Web**
 Crear un **portal web de acceso restringido** para los dueños de taxi que operan en modelo de arrendamiento o administración, que les permita consultar en tiempo real el estado de mantenimiento, historial de servicios realizados, costos incurridos y próximas intervenciones programadas de sus vehículos, generando confianza y reduciendo conflictos contractuales.
 
-### **Objetivo 7: Reportería Analítica y Business Intelligence**
-Establecer el **módulo de Reportes y Analytics** con dashboards interactivos que visualicen indicadores clave de desempeño (disponibilidad de flota, costos por vehículo y por kilómetro, cumplimiento del plan preventivo vs. correctivo, comparativos de proveedores), permitiendo la exportación de datos a Excel y PDF, y facilitando la toma de decisiones estratégicas basada en información actualizada y confiable.
+### **Objetivo 7: Reportería Analítica y Inteligencia de Negocios**
+Establecer el **módulo de Reportes y Analisis** con dashboards interactivos que visualicen indicadores clave de desempeño (disponibilidad de flota, costos por vehículo y por kilómetro, cumplimiento del plan preventivo vs. correctivo, comparativos de proveedores), permitiendo la exportación de datos a Excel y PDF, y facilitando la toma de decisiones estratégicas basada en información actualizada y confiable.
 
 ### **Objetivo 8: Capacitación y Adopción de Usuarios**
 Diseñar e implementar un **programa de capacitación integral** dirigido a los cinco perfiles de usuarios del sistema (administradores, supervisores, mecánicos, conductores y dueños de taxi), que incluya manuales de usuario, video tutoriales, sesiones presenciales y virtuales, y un sistema de soporte técnico inicial, garantizando la adopción efectiva del SMPA y minimizando la resistencia al cambio en la transición desde los procesos manuales actuales.
