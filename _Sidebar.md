@@ -1,7 +1,7 @@
 #### GENERALIDADES ####
 * [Introducción](Introduccion)
 * [Descripción](Descripcion)
-* [Descripción 2](Descripcion 2)
+* [Descripción_2](Descripcion_2)
 ***
 #### ANALISIS ####
 * [Requerimientos](Requerimientos)
