@@ -113,7 +113,3 @@ Cualquier solicitud de cambio que modifique lo establecido en este alcance deber
 | **Mayor**: Nuevos módulos, integraciones con sistemas externos, cambio de tecnología | Dirección de la empresa + Proveedor | Revisión de contrato y adenda |
 
 &gt; **Nota**: El alcance definido en esta sección será la línea base para la aceptación final del proyecto. Cualquier funcionalidad no listada explícitamente en la sección 4.1 se considerará fuera de alcance y requerirá cotización adicional.
-
----
-
-**¿Aprobamos este Punto 4: Alcance y Limitaciones, o necesitas ajustar alguna exclusión o agregar algo más?**
