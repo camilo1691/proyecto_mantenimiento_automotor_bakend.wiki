@@ -6,6 +6,7 @@
 
 ***
 #### ANALISIS ####
+* [Alcance y Limitaciones] (Alcance y Limitaciones)
 * [Requerimientos](Requerimientos)
 * [Historias Usuario](historias_usuario)
 ***
