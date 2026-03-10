@@ -119,7 +119,7 @@ La empresa requiere urgentemente una **aplicación de software integral (SMPA)**
    - Estado de mantenimiento, costos incurridos y próximos servicios
    - Descarga de comprobantes de mantenimiento para contabilidad
 
-7. **Módulo de Reportes, Analytics y Business Intelligence**
+7. **Módulo de Reportes, Analítica y posible Inteligencia de Negocios**
    - Dashboard ejecutivo con KPIs: costo por km, disponibilidad de flota, MTTR (tiempo medio de reparación)
    - Reportes comparativos: vehículo vs. vehículo, taller vs. taller, período vs. período
    - Exportación a Excel, PDF y API para integración con sistemas ERP/contables
