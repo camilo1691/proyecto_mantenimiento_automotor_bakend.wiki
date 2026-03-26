@@ -20,8 +20,7 @@
 * [HUT-004 Configurar entorno de desarrollo compartido](HUT-004_Configurar_entorno_de_desarrollo_compartido)
 
 #### Historias de usuario Funcionales ####
-### Módulo: Gestión de Flota###
-
+####Módulo: Gestión de Flota####
 * [HUF-001 Registrar vehiculo en el sistema](HUF-001_Registrar_vehiculo_en_el_sistema)
 * [HUF-002 Registrar conductor en el sistema](HUF-002_Registrar_conductor_en_el_sistema)
 * [HUF-003 Asignar conductor a vehiculo](HUF-003_Asignar_conductor_a_vehiculo)
@@ -29,25 +28,30 @@
 * [HUF-005 Crear usuario con rol especifico](HUF-005_Crear_usuario_con_rol_especifico)
 * [HUF-006 Consultar auditoria de acciones del sistema](HUF-006_Consultar_auditoria_de_acciones_del_sistema)
 
-### Módulo: Gestión de Taller###
-
+####Módulo: Gestión de Taller####
 * [HUF-007 Crear orden de trabajo](HUF-007_Crear_orden_de_trabajo)
 * [HUF-008 Registrar servicio en orden de trabajo](HUF-008_Registrar_servicio_en_orden_de_trabajo)
 * [HUF-009 Firmar digitalmente entrega de vehiculo](HUF-009_Firmar_digitalmente_entrega_de_vehiculo)
 * [HUF-010 Consultar ordenes de trabajo asignadas](HUF-010_Consultar_ordenes_de_trabajo_asignadas)
 
-
+####Módulo: Alertas y Notificaciones####
 * [HUF-011 Configurar parametros de alerta preventiva](HUF-011_Configurar_parametros_de_alerta_preventiva)
 * [HUF-012 Recibir alerta de mantenimiento proximo](HUF-012_Recibir_alerta_de_mantenimiento_proximo)
 * [HUF-013 Escalar alerta no atendida](HUF-013_Escalar_alerta_no_atendida)
+
+####Módulo: Control de Inventario####
 * [HUF-014 Registrar entrada de repuestos al inventario](HUF-014_Registrar_entrada_de_repuestos_al_inventario)
 * [HUF-015 Asignar repuestos a orden de trabajo](HUF-015_Asignar_repuestos_a_orden_de_trabajo)
 * [HUF-016 Generar alerta de stock bajo](HUF-016_Generar_alerta_de_stock_bajo)
-* [HUF-017 Consultar estado de vehiculo arrendado](HUF-017_Consultar_estado_de_vehiculo_arrendado)
-* [HUF-018 Visualizar dashboard ejecutivo con KPIs](HUF-018_Visualizar_dashboard_ejecutivo_con_KPIs)
-* [HUF-019 Exportar reporte de costos a Excel](HUF-019_Exportar_reporte_de_costos_a_Excel)
-* [HUF-020 Descargar comprobante de mantenimiento](HUF-020_Descargar_comprobante_de_mantenimiento)
-* [HUF-021 Filtrar historial por rango de fechas](HUF-021_Filtrar_historial_por_rango_de_fechas)
+
+####Módulo: Reportes y BI####
+* [HUF-017 Visualizar dashboard ejecutivo con KPIs](HUF-018_Visualizar_dashboard_ejecutivo_con_KPIs)
+* [HUF-018 Exportar reporte de costos a Excel](HUF-019_Exportar_reporte_de_costos_a_Excel)
+
+####Módulo: Portal Dueños de Taxi####
+* [HUF-018 Consultar estado de vehiculo arrendado](HUF-017_Consultar_estado_de_vehiculo_arrendado)
+* [HUF-019 Descargar comprobante de mantenimiento](HUF-020_Descargar_comprobante_de_mantenimiento)
+* [HUF-020 Filtrar historial por rango de fechas](HUF-021_Filtrar_historial_por_rango_de_fechas)
 ***
 
 #### DISEÑO ####
