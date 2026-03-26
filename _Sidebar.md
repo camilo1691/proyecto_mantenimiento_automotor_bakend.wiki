@@ -12,7 +12,7 @@
 * [Historias Usuario](historias_usuario)
 
 ***
-#### Historias de usuario Tecnicas ####
+#### Historias Tecnicas ####
 
 * [HUT-001 Configurar proyecto Quarkus con PostgreSQL local](HUT-001_Configurar_proyecto_Quarkus_con_PostgreSQL_local)
 * [HUT-002 Implementar autenticacion JWT con Quarkus Security](HUT-002_Implementar_autenticacion_JWT_con_Quarkus_Security)
@@ -20,6 +20,7 @@
 * [HUT-004 Configurar entorno de desarrollo compartido](HUT-004_Configurar_entorno_de_desarrollo_compartido)
 
 #### Historias de usuario Funcionales ####
+### Módulo: Gestión de Flota###
 
 * [HUF-001 Registrar vehiculo en el sistema](HUF-001_Registrar_vehiculo_en_el_sistema)
 * [HUF-002 Registrar conductor en el sistema](HUF-002_Registrar_conductor_en_el_sistema)
@@ -27,10 +28,15 @@
 * [HUF-004 Consultar historial medico del vehiculo](HUF-004_Consultar_historial_medico_del_vehiculo)
 * [HUF-005 Crear usuario con rol especifico](HUF-005_Crear_usuario_con_rol_especifico)
 * [HUF-006 Consultar auditoria de acciones del sistema](HUF-006_Consultar_auditoria_de_acciones_del_sistema)
+
+### Módulo: Gestión de Taller###
+
 * [HUF-007 Crear orden de trabajo](HUF-007_Crear_orden_de_trabajo)
 * [HUF-008 Registrar servicio en orden de trabajo](HUF-008_Registrar_servicio_en_orden_de_trabajo)
 * [HUF-009 Firmar digitalmente entrega de vehiculo](HUF-009_Firmar_digitalmente_entrega_de_vehiculo)
 * [HUF-010 Consultar ordenes de trabajo asignadas](HUF-010_Consultar_ordenes_de_trabajo_asignadas)
+
+
 * [HUF-011 Configurar parametros de alerta preventiva](HUF-011_Configurar_parametros_de_alerta_preventiva)
 * [HUF-012 Recibir alerta de mantenimiento proximo](HUF-012_Recibir_alerta_de_mantenimiento_proximo)
 * [HUF-013 Escalar alerta no atendida](HUF-013_Escalar_alerta_no_atendida)
