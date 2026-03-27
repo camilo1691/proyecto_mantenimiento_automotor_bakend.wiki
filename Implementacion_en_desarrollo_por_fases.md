@@ -101,44 +101,6 @@
 
 ---
 
-## Resumen de Distribución
-
-### Cristian Camilo Ardila Gómez
-
-| Fase | Historias Backend | Historias Frontend | Puntos Totales |
-|------|-------------------|--------------------|----------------|
-| Fase 0 | 2 (HUT-001, HUT-002) | 1 (HUT-004 apoyo) | 21 puntos |
-| Fase 1 | 3 (HUF-001, HUF-005, HUF-004) | 3 (HUF-002, HUF-003, HUF-006) | 26 puntos |
-| Fase 2 | 2 (HUF-010, HUF-009) | 2 (HUF-007, HUF-008) | 21 puntos |
-| Fase 3 | 2 (HUF-011, HUF-013) | 1 (HUF-012) | 18 puntos |
-| Fase 4 | 4 (HUF-016, HUF-017, HUF-020, HUF-019) | 4 (HUF-014, HUF-015, HUF-021, HUF-018) | 26 puntos |
-| **TOTAL** | **13 historias** | **11 historias** | **112 puntos** |
-
-### Andres Sebastian Daza Gruesso
-
-| Fase | Historias Backend | Historias Frontend | Puntos Totales |
-|------|-------------------|--------------------|----------------|
-| Fase 0 | 1 (HUT-003) | 1 (HUT-002 login) | 13 puntos |
-| Fase 1 | 3 (HUF-002, HUF-003, HUF-006) | 3 (HUF-001, HUF-005, HUF-004) | 18 puntos |
-| Fase 2 | 2 (HUF-007, HUF-008) | 2 (HUF-010, HUF-009) | 21 puntos |
-| Fase 3 | 1 (HUF-012) | 2 (HUF-011, HUF-013) | 10 puntos |
-| Fase 4 | 4 (HUF-014, HUF-015, HUF-021, HUF-018) | 4 (HUF-016, HUF-017, HUF-020, HUF-019) | 29 puntos |
-| **TOTAL** | **11 historias** | **12 historias** | **91 puntos** |
-
----
-
-## Ajuste para Equidad Total
-
-Para lograr **distribución 50/50 exacta**, se propone:
-
-| Ajuste | Descripción |
-|--------|-------------|
-| **Cristian** toma liderazgo en | Arquitectura inicial (Fase 0), seguridad JWT, reportes complejos (PDF/Excel) |
-| **Andres** toma liderazgo en | UI/UX avanzada, dashboard con gráficos, portal de dueños |
-| **Colaboración** | Code reviews cruzados, pair programming en historias complejas (HUF-008, HUF-018) |
-
----
-
 ## Hitos de Entrega Conjuntos
 
 | Hito | Fecha Tentativa | Responsables | Estado del Sistema |
