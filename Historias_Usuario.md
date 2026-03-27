@@ -4,7 +4,7 @@
 
 | ID | Título |
 |----|--------|
-| [https://github.com/camilo1691/proyecto_mantenimiento_automotor/wiki/HUT-001_Configurar_proyecto_Quarkus_con_PostgreSQL_local] | Configurar proyecto Quarkus con PostgreSQL local |
+| HUT-001 | Configurar proyecto Quarkus con PostgreSQL local |
 | HUT-002 | Implementar autenticación JWT con Quarkus Security |
 | HUT-003 | Crear estructura base de datos con Flyway |
 | HUT-004 | Configurar entorno de desarrollo compartido |
