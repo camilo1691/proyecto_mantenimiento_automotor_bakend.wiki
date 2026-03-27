@@ -4,7 +4,7 @@
 
 | ID | Título |
 |----|--------|
-| HUT-001 | Configurar proyecto Quarkus con PostgreSQL local |
+|[HUF-001](HUF-001_Registrar_vehiculo_en_el_sistema) | Configurar proyecto Quarkus con PostgreSQL local |
 | HUT-002 | Implementar autenticación JWT con Quarkus Security |
 | HUT-003 | Crear estructura base de datos con Flyway |
 | HUT-004 | Configurar entorno de desarrollo compartido |
