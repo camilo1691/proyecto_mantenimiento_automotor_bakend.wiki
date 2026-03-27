@@ -17,9 +17,9 @@
 
 | Característica | ¿Cumple? | Justificación |
 |----------------|----------|---------------|
-| **I** - Independent | Sí | No depende de otras historias |
-| **N** - Negotiable | No | Configuración técnica estándar |
-| **V** - Valuable | Sí | Habilita todo el desarrollo posterior |
-| **E** - Estimable | Sí | Tarea técnica bien definida |
-| **S** - Small | Sí | 8 puntos, completable en 1 sprint |
-| **T** - Testable | Sí | Verificación por conexión exitosa |
+| **I** - Independent | | |
+| **N** - Negotiable | | |
+| **V** - Valuable | |  |
+| **E** - Estimable | |  |
+| **S** - Small | |  |
+| **T** - Testable | |  |
