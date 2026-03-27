@@ -54,7 +54,7 @@
 * [HUF-020 Filtrar historial por rango de fechas](HUF-021_Filtrar_historial_por_rango_de_fechas)
 ***
 #### Desarrollo ####
-* [Implementacion en desarrrollo por fases](Implementacion en desarrrollo por fases)
+* [Implementacion en desarrollo por fases](Implementacion_en_desarrollo_por_fases)
 #### DISEÑO ####
 *[Prototipo](Prototipo)
 ***
