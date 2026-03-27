@@ -101,7 +101,7 @@
 
 ---
 
-## Resumen de Distribución Equitativa
+## Resumen de Distribución
 
 ### Cristian Camilo Ardila Gómez
 
