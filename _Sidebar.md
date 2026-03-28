@@ -45,13 +45,13 @@
 * [HUF-016 Generar alerta de stock bajo](HUF-016_Generar_alerta_de_stock_bajo)
 
 #### Módulo: Reportes y BI ####
-* [HUF-017 Visualizar dashboard ejecutivo con KPIs](HUF-018_Visualizar_dashboard_ejecutivo_con_KPIs)
-* [HUF-018 Exportar reporte de costos a Excel](HUF-019_Exportar_reporte_de_costos_a_Excel)
+* [HUF-017 Visualizar dashboard ejecutivo con KPIs](HUF-017_Visualizar_dashboard_ejecutivo_con_KPIs)
+* [HUF-018 Exportar reporte de costos a Excel](HUF-018_Exportar_reporte_de_costos_a_Excel)
 
 #### Módulo: Portal Dueños de Taxi ####
-* [HUF-018 Consultar estado de vehiculo arrendado](HUF-017_Consultar_estado_de_vehiculo_arrendado)
-* [HUF-019 Descargar comprobante de mantenimiento](HUF-020_Descargar_comprobante_de_mantenimiento)
-* [HUF-020 Filtrar historial por rango de fechas](HUF-021_Filtrar_historial_por_rango_de_fechas)
+* [HUF-019 Consultar estado de vehiculo arrendado](HUF-019_Consultar_estado_de_vehiculo_arrendado)
+* [HUF-020 Descargar comprobante de mantenimiento](HUF-020_Descargar_comprobante_de_mantenimiento)
+* [HUF-021 Filtrar historial por rango de fechas](HUF-021_Filtrar_historial_por_rango_de_fechas)
 ***
 #### Desarrollo ####
 * [Implementacion en desarrollo por fases](Implementacion_en_desarrollo_por_fases)
