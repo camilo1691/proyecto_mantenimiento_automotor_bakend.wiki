@@ -1,8 +1,8 @@
-### **HUF-017: Consultar estado de vehículo arrendado**
+### **HUF-019: Consultar estado de vehículo arrendado**
 
 | Campo | Contenido |
 |-------|-----------|
-| **ID** | HUF-017 |
+| **ID** | HUF-019 |
 | **Título** | Consultar estado de vehículo arrendado |
 | **Descripción** | Como dueño de taxi, quiero consultar el estado y mantenimientos de mi vehículo arrendado, para tener transparencia de la gestión. |
 | **Tipo** | Funcional |
