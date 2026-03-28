@@ -4,10 +4,11 @@
 
 | ID | Título |
 |----|--------|
-|[HUF-001](HUF-001_Registrar_vehiculo_en_el_sistema) | Configurar proyecto Quarkus con PostgreSQL local |
-| HUT-002 | Implementar autenticación JWT con Quarkus Security |
-| HUT-003 | Crear estructura base de datos con Flyway |
-| HUT-004 | Configurar entorno de desarrollo compartido |
+| [HUT-001](HUT-001_Configurar_proyecto_Quarkus_con_PostgreSQL_local) | Configurar proyecto Quarkus con PostgreSQL local |
+| [HUT-002](HUT-002_Implementar_autenticacion_JWT_con_Quarkus_Security) | Implementar autenticación JWT con Quarkus Security |
+| [HUT-003](HUT-003_Crear_estructura_base_de_datos_con_Flyway) | Crear estructura base de datos con Flyway |
+| [HUT-004](HUT-004_Configurar_entorno_de_desarrollo_compartido) | Configurar entorno de desarrollo compartido |
+
 
 ## Historias Funcionales (HUF)
 
