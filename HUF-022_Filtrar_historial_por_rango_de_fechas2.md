@@ -10,7 +10,7 @@
 | **Estimación** | 8 puntos |
 | **Prioridad** | Must |
 | **Riesgo** | Bajo |
-| **Criterios de Validación (Gherkin)** | Característica: Registro de vehículos en el sistema<br><br>
+| **Criterios de Validación (Gherkin)** | Característica: Registro de vehículos en el sistema <br><br>
 
 Escenario: Registro exitoso completo con todos los documentos vigentes<br>
 Dado que ingreso todos los datos obligatorios válidos:<br>
