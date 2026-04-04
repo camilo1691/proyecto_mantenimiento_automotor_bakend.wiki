@@ -10,74 +10,69 @@
 | **Estimación** | 13 puntos |
 | **Prioridad** | Must |
 | **Riesgo** | Medio |
-| **Criterios de Validación (Gherkin)** | <pre>
+| **Criterios de Validación (Gherkin)** | Característica: Registro de vehículos en el sistema<br><br>
+Escenario 1: Registro exitoso completo con todos los documentos vigentes<br>
+Dado que ingreso todos los datos obligatorios válidos<br>
+- Placa: ABC-123<br>
+- Marca: Chevrolet<br>
+- Modelo: Spark GT<br>
+- Año: 2020<br>
+- Color: Rojo<br>
+- Número de motor: MOT123456<br>
+- Número de chasis-VIN: 3HGBH41JXMN109186<br>
+- Tipo de combustible: Gasolina<br>
+- Capacidad: 4 pasajeros<br>
+- Tipo de servicio: Individual<br>
+Y adjunto documentos en PDF (máx 50MB cada uno):<br>
+- Tarjeta de propiedad<br>
+- SOAT vigente (vence en 6 meses)<br>
+- Revisión técnico-mecánica vigente (vence en 3 meses)<br>
+- Seguro contractual<br>
+- Tarjeta de operación<br>
+Y adjunto 4 fotos del vehículo (frontal, izquierda, derecha, trasera)<br>
+Cuando guardo el registro<br>
+Entonces el vehículo se crea con estado "Activo"<br>
+Y veo mensaje "Vehículo ABC-123 registrado exitosamente"<br>
+Y los documentos se almacenan vinculados al vehículo<br><br>
 
-Feature: Registro de vehículos en el sistema
+Escenario 2: Placa duplicada con sugerencia de búsqueda<br>
+Dado que ingreso placa "ABC-123" ya existente en otro vehículo<br>
+Cuando intento guardar<br>
+Entonces recibo error "La placa ABC-123 ya está registrada"<br>
+Y el sistema muestra sugerencia "¿Desea consultar el vehículo existente?"<br>
+Y al aceptar, redirige a ficha del vehículo duplicado<br><br>
 
-  Scenario: Registro exitoso completo con todos los documentos vigentes
-    Given que ingreso todos los datos obligatorios válidos
-      | Placa | ABC-123 |
-      | Marca | Chevrolet |
-      | Modelo | Spark GT |
-      | Año | 2020 |
-      | Color | Rojo |
-      | Número de motor | MOT123456 |
-      | Número de chasis-VIN | 3HGBH41JXMN109186 |
-      | Tipo de combustible | Gasolina |
-      | Capacidad | 4 pasajeros |
-      | Tipo de servicio | Individual |
-    And adjunto documentos en PDF (máx 50MB cada uno):
-      | Tarjeta de propiedad |
-      | SOAT vigente (vence en 6 meses) |
-      | Revisión técnico-mecánica vigente (vence en 3 meses) |
-      | Seguro contractual |
-      | Tarjeta de operación |
-    And adjunto 4 fotos del vehículo (frontal, izquierda, derecha, trasera)
-    When guardo el registro
-    Then el vehículo se crea con estado "Activo"
-    And veo mensaje "Vehículo ABC-123 registrado exitosamente"
-    And los documentos se almacenan vinculados al vehículo
+Escenario 3: Chasis o motor duplicado<br>
+Dado que ingreso número de chasis "3HGBH41JXMN109186" ya existente<br>
+Cuando intento guardar<br>
+Entonces recibo error "El número de chasis ya está registrado en vehículo placa XYZ-789"<br>
+Y no permite guardar hasta corregir<br><br>
 
-  Scenario: Placa duplicada con sugerencia de búsqueda
-    Given que ingreso placa "ABC-123" ya existente en otro vehículo
-    When intento guardar
-    Then recibo error "La placa ABC-123 ya está registrada"
-    And el sistema muestra sugerencia "¿Desea consultar el vehículo existente?"
-    And al aceptar, redirige a ficha del vehículo duplicado
+Escenario 4: Pre-registro sin documentos completos<br>
+Dado que ingreso todos los datos del vehículo<br>
+Pero no adjunto tarjeta de operación (documento obligatorio para taxis)<br>
+Cuando selecciono "Guardar como pre-registro"<br>
+Entonces el vehículo se crea con estado "Pre-registro - Documentos pendientes"<br>
+Y genera alerta para completar documentación antes de activar<br><br>
 
-  Scenario: Chasis o motor duplicado
-    Given que ingreso número de chasis "3HGBH41JXMN109186" ya existente
-    When intento guardar
-    Then recibo error "El número de chasis ya está registrado en vehículo placa XYZ-789"
-    And no permite guardar hasta corregir
+Escenario 5: Documento vencido - Estado inactivo<br>
+Dado que el SOAT adjunto venció hace 10 días<br>
+Cuando intento guardar como "Activo"<br>
+Entonces el sistema bloquea y muestra error "No se puede activar vehículo con SOAT vencido"<br>
+Y sugiere "Guarde como Pre-registro o actualice el SOAT"<br>
+Cuando guardo como "Pre-registro"<br>
+Entonces el vehículo se crea con estado "Inactivo - SOAT vencido"<br>
+Y genera alerta crítica para actualizar SOAT<br><br>
 
-  Scenario: Pre-registro sin documentos completos
-    Given que ingreso todos los datos del vehículo
-    But no adjunto tarjeta de operación (documento obligatorio para taxis)
-    When selecciono "Guardar como pre-registro"
-    Then el vehículo se crea con estado "Pre-registro - Documentos pendientes"
-    And genera alerta para completar documentación antes de activar
-
-  Scenario: Documento vencido - Estado inactivo
-    Given que el SOAT adjunto venció hace 10 días
-    When intento guardar como "Activo"
-    Then el sistema bloquea y muestra error "No se puede activar vehículo con SOAT vencido"
-    And sugiere "Guarde como Pre-registro o actualice el SOAT"
-    When guardo como "Pre-registro"
-    Then el vehículo se crea con estado "Inactivo - SOAT vencido"
-    And genera alerta crítica para actualizar SOAT
-
-  Scenario: Validaciones de campos y archivos
-    Given que dejo vacío el campo "Número de motor"
-    Or ingreso año "1800" (fuera de rango 1990-2026)
-    Or adjunto archivo de 60MB
-    Or adjunto formato .jpg en lugar de PDF para SOAT
-    When intento guardar
-    Then veo mensajes de error específicos por campo
-    And el cursor se posiciona en el primer error
-    And no permite guardar hasta corregir todos
-
-</pre> |
+Escenario 6: Validaciones de campos y archivos<br>
+Dado que dejo vacío el campo "Número de motor"<br>
+O ingreso año "1800" (fuera de rango 1990-2026)<br>
+O adjunto archivo de 60MB<br>
+O adjunto formato .jpg en lugar de PDF para SOAT<br>
+Cuando intento guardar<br>
+Entonces veo mensajes de error específicos por campo<br>
+Y el cursor se posiciona en el primer error<br>
+Y no permite guardar hasta corregir todos |
 
 ---
 
