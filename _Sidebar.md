@@ -52,6 +52,7 @@
 * [HUF-019 Consultar estado de vehiculo arrendado](HUF-019_Consultar_estado_de_vehiculo_arrendado)
 * [HUF-020 Descargar comprobante de mantenimiento](HUF-020_Descargar_comprobante_de_mantenimiento)
 * [HUF-021 Filtrar historial por rango de fechas](HUF-021_Filtrar_historial_por_rango_de_fechas)
+* [HUF-022 Filtrar historial por rango de fechas](HUF-022_Filtrar_historial_por_rango_de_fechas2)
 
 ***
 #### DESARROLLO ####
