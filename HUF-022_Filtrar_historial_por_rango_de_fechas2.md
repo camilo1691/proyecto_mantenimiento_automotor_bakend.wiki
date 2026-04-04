@@ -1,27 +1,25 @@
-### **HUT-001: Configurar proyecto Quarkus con PostgreSQL local**
+### **HUF-001: Registrar vehículo en el sistema**
 
 | Campo | Contenido |
 |-------|-----------|
-| **ID** | HUT-001 |
-| **Título** | Configurar proyecto Quarkus con PostgreSQL local |
-| **Descripción** | Como desarrollador, quiero configurar el proyecto Quarkus con conexión a PostgreSQL local, para establecer la base técnica del backend. |
-| **Tipo** | Técnica - Infraestructura |
-| **Módulo** | Fundación Técnica |
+| **ID** | HUF-001 |
+| **Título** | Registrar vehículo en el sistema |
+| **Descripción** | Como supervisor, quiero registrar un nuevo vehículo con sus datos técnicos y documentos, para darlo de alta en la flota. |
+| **Tipo** | Funcional |
+| **Módulo** | Gestión de Flota |
 | **Estimación** | 8 puntos |
 | **Prioridad** | Must |
-| **Riesgo** | Medio |
-| **Dependencias** | Ninguna |
-| **Criterios de Validación (Gherkin)** | <pre>Dado que tengo Docker instalado<br>Cuando ejecuto docker-compose up postgresql<br>Entonces la base de datos está accesible en localhost:5432<br><br>Dado que el proyecto Quarkus está configurado<br>Cuando ejecuto ./mvnw quarkus:dev<br>Entonces la aplicación inicia sin errores de conexión a BD</pre> |
+| **Riesgo** | Bajo |
+| **Dependencias** | HUT-001, HUT-003 |
+| **Criterios de Validación (Gherkin)** | <pre>Escenario 1: Registro exitoso<br>Dado que ingreso datos válidos del vehículo (placa, marca, modelo, año)<br>Cuando guardo el registro<br>Entonces el vehículo aparece en el listado con estado "Activo"<br><br>Escenario 2: Placa duplicada<br>Dado que intento registrar una placa ya existente<br>Cuando guardo el registro<br>Entonces recibo mensaje de error "Placa ya registrada"<br><br>Escenario 3: Adjuntar documentos<br>Dado que registro un vehículo<br>Cuando adjunto SOAT y RTM en PDF<br>Entonces los documentos se almacenan y aparecen en la ficha</pre> |
 
 **Tabla INVEST:**
 
 | Característica | ¿Cumple? | Justificación |
 |----------------|----------|---------------|
-| **I** - Independent | Sí | No depende de otras historias |
-| **N** - Negotiable | No | Configuración técnica estándar |
-| **V** - Valuable | Sí | Habilita todo el desarrollo posterior |
-| **E** - Estimable | Sí | Tarea técnica bien definida |
-| **S** - Small | Sí | 8 puntos, completable en 1 sprint |
-| **T** - Testable | Sí | Verificación por conexión exitosa |
-
----
+| **I** - Independent | No | Depende de estructura BD (HUT-003) |
+| **N** - Negotiable | Sí | Campos requeridos negociables |
+| **V** - Valuable | Sí | Core del negocio |
+| **E** - Estimable | Sí | CRUD estándar |
+| **S** - Small | Sí | 8 puntos, 1 semana |
+| **T** - Testable | Sí | Verificación en listado y BD |
