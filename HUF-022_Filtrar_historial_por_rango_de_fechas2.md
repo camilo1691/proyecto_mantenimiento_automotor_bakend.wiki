@@ -10,26 +10,7 @@
 | **Estimación** | 8 puntos |
 | **Prioridad** | Must |
 | **Riesgo** | Bajo |
-| **Criterios de Validación (Gherkin)** | Característica: Registro de vehículos en el sistema <br>
-
-Escenario: Registro exitoso completo con todos los documentos vigentes<br>
-Dado que ingreso todos los datos obligatorios válidos:<br>
-Placa: ABC-123<br>
-Marca: Chevrolet<br>
-Modelo: Spark GT<br>
-Año: 2020<br>
-Color: Rojo<br>
-Número de motor: MOT123456<br>
-Número de chasis-VIN: 3HGBH41JXMN109186<br>
-Tipo de combustible: Gasolina<br>
-Capacidad: 4 pasajeros<br>
-Tipo de servicio: Individual<br>
-Y adjunto documentos en PDF (máx 50MB cada uno):<br>
-Tarjeta de propiedad<br>
-SOAT vigente (vence en 6 meses)<br>
-Revisión técnico-mecánica vigente (vence en 3 meses)<br>
-Seguro contractual<br>
-Tarjeta de operación<br>
+| **Criterios de Validación (Gherkin)** | Característica: Registro de vehículos en el sistema <br>Escenario: Registro exitoso completo con todos los documentos vigentes<br>Dado que ingreso todos los datos obligatorios válidos:<br>Placa: ABC-123<br>Marca: Chevrolet<br>Modelo: Spark GT<br>Año: 2020<br>Color: Rojo<br>Número de motor: MOT123456<br>Número de chasis-VIN: 3HGBH41JXMN109186<br>Tipo de combustible: Gasolina<br>Capacidad: 4 pasajeros<br>Tipo de servicio: Individual<br>Y adjunto documentos en PDF (máx 50MB cada uno):<br>Tarjeta de propiedad<br>SOAT vigente (vence en 6 meses)<br>Revisión técnico-mecánica vigente (vence en 3 meses)<br>Seguro contractual<br>Tarjeta de operación<br>
 Y adjunto 4 fotos del vehículo (frontal, izquierda, derecha, trasera)<br>
 Cuando guardo el registro<br>
 Entonces el vehículo se crea con estado "Activo"<br>
