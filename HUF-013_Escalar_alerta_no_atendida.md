@@ -23,3 +23,24 @@
 | **E** - Estimable | Sí | Lógica de temporizador |
 | **S** - Small | Sí | 5 puntos |
 | **T** - Testable | Sí | Cambios de estado por tiempo |
+
+
+### Sprint Backlog - HUF-013
+
+| ID Tarea | Descripción | Tipo | Responsable | Estimación | Prioridad | Estado |
+|----------|------------|------|-------------|------------|-----------|--------|
+| SB-001 | Extender modelo de notificación para incluir estado de escalamiento y fecha de creación | Backend / BD | Equipo | 3h | Alta | Pendiente |
+| SB-002 | Agregar campos: estado_alerta (pendiente, atendida, escalada), fecha_ultimo_cambio | Backend / BD | Equipo | 3h | Alta | Pendiente |
+| SB-003 | Implementar lógica de evaluación de tiempo sin atención | Backend | Equipo | 4h | Alta | Pendiente |
+| SB-004 | Configurar reglas de escalamiento (3 días, 24h para código rojo) | Backend | Equipo | 4h | Alta | Pendiente |
+| SB-005 | Implementar proceso automático (job) para escalar alertas | Backend | Equipo | 5h | Alta | Pendiente |
+| SB-006 | Cambiar estado de alerta a "Escalada - Atención requerida" | Backend | Equipo | 3h | Alta | Pendiente |
+| SB-007 | Generar notificación adicional para nivel gerencial | Backend | Equipo | 3h | Media | Pendiente |
+| SB-008 | Crear endpoint para consultar alertas escaladas | Backend | Equipo | 3h | Alta | Pendiente |
+| SB-009 | Implementar filtro por tiempo de retraso | Backend | Equipo | 3h | Media | Pendiente |
+| SB-010 | Crear vista de alertas escaladas (gerencial) | Frontend | Equipo | 5h | Alta | Pendiente |
+| SB-011 | Resaltar visualmente alertas críticas escaladas | Frontend | Equipo | 3h | Media | Pendiente |
+| SB-012 | Mostrar métricas de cumplimiento (tiempo de atención) | Frontend | Equipo | 4h | Media | Pendiente |
+| SB-013 | Pruebas unitarias backend (lógica de escalamiento) | QA | Equipo | 4h | Alta | Pendiente |
+| SB-014 | Pruebas funcionales (cambio de estado y visualización) | QA | Equipo | 4h | Alta | Pendiente |
+| SB-015 | Ajustes y corrección de bugs | General | Equipo | 4h | Alta | Pendiente |
