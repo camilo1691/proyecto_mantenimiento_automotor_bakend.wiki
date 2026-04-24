@@ -23,3 +23,22 @@
 | **E** - Estimable | Sí | Consulta programada |
 | **S** - Small | Sí | 5 puntos |
 | **T** - Testable | Sí | Colores y redirección |
+
+### Sprint Backlog - HUF-012
+
+| ID Tarea | Descripción | Tipo | Responsable | Estimación | Prioridad | Estado |
+|----------|------------|------|-------------|------------|-----------|--------|
+| SB-001 | Diseñar modelo de notificación (vehículo, tipo alerta, prioridad, estado) | Backend / BD | Equipo | 3h | Alta | Pendiente |
+| SB-002 | Crear tabla notificaciones en base de datos | BD | Equipo | 3h | Alta | Pendiente |
+| SB-003 | Implementar entidad Notificacion | Backend | Equipo | 3h | Alta | Pendiente |
+| SB-004 | Crear endpoint API para consultar alertas activas | Backend | Equipo | 4h | Alta | Pendiente |
+| SB-005 | Implementar lógica de priorización (rojo, amarillo, verde) | Backend | Equipo | 3h | Media | Pendiente |
+| SB-006 | Filtrar alertas por usuario (supervisor) | Backend | Equipo | 3h | Alta | Pendiente |
+| SB-007 | Crear componente de dashboard para mostrar alertas | Frontend | Equipo | 5h | Alta | Pendiente |
+| SB-008 | Implementar indicadores visuales (badge, colores, urgencia) | Frontend | Equipo | 4h | Alta | Pendiente |
+| SB-009 | Mostrar listado de alertas priorizadas | Frontend | Equipo | 4h | Alta | Pendiente |
+| SB-010 | Implementar acción "Crear orden" desde alerta | Frontend | Equipo | 4h | Alta | Pendiente |
+| SB-011 | Redirigir a formulario de orden con datos prellenados | Frontend | Equipo | 3h | Alta | Pendiente |
+| SB-012 | Pruebas unitarias backend (consulta y prioridad) | QA | Equipo | 3h | Media | Pendiente |
+| SB-013 | Pruebas funcionales (visualización, colores, redirección) | QA | Equipo | 4h | Alta | Pendiente |
+| SB-014 | Ajustes y corrección de bugs | General | Equipo | 4h | Alta | Pendiente |
