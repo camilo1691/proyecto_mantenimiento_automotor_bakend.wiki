@@ -23,3 +23,26 @@
 | **E** - Estimable | Sí | Motor de reglas definido |
 | **S** - Small | Sí | 8 puntos |
 | **T** - Testable | Sí | Disparo de alertas |
+
+
+
+### Sprint Backlog - HUF-011
+
+| ID Tarea | Descripción | Tipo | Responsable | Estimación | Prioridad | Estado |
+|----------|------------|------|-------------|------------|-----------|--------|
+| SB-001 | Diseñar modelo de reglas de alerta (tipo vehículo, tipo mantenimiento, umbral) | Backend / BD | Equipo | 4h | Alta | Pendiente |
+| SB-002 | Diseñar estructura de parámetros (km, días, tipo alerta) | Backend / BD | Equipo | 4h | Alta | Pendiente |
+| SB-003 | Crear tabla parametros_alerta en base de datos | BD | Equipo | 4h | Alta | Pendiente |
+| SB-004 | Implementar entidad ParametroAlerta | Backend | Equipo | 3h | Alta | Pendiente |
+| SB-005 | Crear endpoint API para configurar reglas de alerta | Backend | Equipo | 4h | Alta | Pendiente |
+| SB-006 | Validar tipo de vehículo existente | Backend | Equipo | 2h | Alta | Pendiente |
+| SB-007 | Implementar lógica para guardar múltiples umbrales (ej: 30, 15, 7 días) | Backend | Equipo | 4h | Alta | Pendiente |
+| SB-008 | Diseñar lógica de evaluación de alertas (motor simple de reglas) | Backend | Equipo | 5h | Alta | Pendiente |
+| SB-009 | Implementar proceso automático (job programado) para evaluar alertas | Backend | Equipo | 6h | Alta | Pendiente |
+| SB-010 | Generar notificaciones cuando se cumplan condiciones | Backend | Equipo | 4h | Media | Pendiente |
+| SB-011 | Crear formulario de configuración de alertas | Frontend | Equipo | 5h | Alta | Pendiente |
+| SB-012 | Permitir ingreso de múltiples umbrales en frontend | Frontend | Equipo | 3h | Media | Pendiente |
+| SB-013 | Mostrar reglas configuradas | Frontend | Equipo | 3h | Media | Pendiente |
+| SB-014 | Pruebas unitarias backend (reglas y evaluación) | QA | Equipo | 4h | Alta | Pendiente |
+| SB-015 | Pruebas funcionales (configuración y generación de alertas) | QA | Equipo | 5h | Alta | Pendiente |
+| SB-016 | Ajustes y corrección de bugs | General | Equipo | 5h | Alta | Pendiente |
