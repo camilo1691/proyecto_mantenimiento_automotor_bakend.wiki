@@ -22,3 +22,23 @@
 | **E** - Estimable | Sí | CRUD simple |
 | **S** - Small | Sí | 5 puntos |
 | **T** - Testable | Sí | Listado y validaciones |
+
+### Sprint Backlog - HUF-002
+
+| ID Tarea | Descripción | Tipo | Responsable | Estimación | Prioridad | Estado |
+|----------|------------|------|-------------|------------|-----------|--------|
+| SB-025 | Diseñar modelo de datos para conductor (nombre, cédula, teléfono, licencia, fecha vencimiento) | Backend / BD | Equipo | 3h | Alta | Pendiente |
+| SB-026 | Crear tabla conductor en base de datos | BD | Equipo | 3h | Alta | Pendiente |
+| SB-027 | Implementar entidad Conductor | Backend | Equipo | 2h | Alta | Pendiente |
+| SB-028 | Crear endpoint API para registrar conductor | Backend | Equipo | 4h | Alta | Pendiente |
+| SB-029 | Implementar validación de cédula única | Backend | Equipo | 2h | Alta | Pendiente |
+| SB-030 | Implementar validaciones de campos obligatorios | Backend | Equipo | 2h | Alta | Pendiente |
+| SB-031 | Implementar lógica de alerta por vencimiento de licencia | Backend | Equipo | 3h | Media | Pendiente |
+| SB-032 | Crear formulario de registro de conductor | Frontend | Equipo | 5h | Alta | Pendiente |
+| SB-033 | Implementar validaciones en frontend (campos requeridos, formatos) | Frontend | Equipo | 3h | Media | Pendiente |
+| SB-034 | Implementar mensajes de error y éxito | Frontend | Equipo | 2h | Alta | Pendiente |
+| SB-035 | Crear vista de listado de conductores | Frontend | Equipo | 4h | Alta | Pendiente |
+| SB-036 | Implementar visualización de alerta de vencimiento (UI) | Frontend | Equipo | 3h | Media | Pendiente |
+| SB-037 | Pruebas unitarias backend | QA | Equipo | 3h | Media | Pendiente |
+| SB-038 | Pruebas funcionales (registro, duplicados, alertas) | QA | Equipo | 4h | Alta | Pendiente |
+| SB-039 | Ajustes y corrección de bugs | General | Equipo | 4h | Alta | Pendiente |
