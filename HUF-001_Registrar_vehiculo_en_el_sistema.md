@@ -24,3 +24,33 @@
 | **E** - Estimable | Sí | CRUD estándar |
 | **S** - Small | Sí | 13 puntos, 1 sprint |
 | **T** - Testable | Sí | Validación mediante escenarios Gherkin y pruebas funcionales |
+
+### Sprint Backlog - HUF-001
+
+| ID Tarea | Descripción | Tipo | Responsable | Estimación | Prioridad | Estado |
+|----------|------------|------|-------------|------------|-----------|--------|
+| SB-001 | Diseñar modelo de datos para vehículo (campos obligatorios + estado) | Backend / BD | Equipo | 4h | Alta | Pendiente |
+| SB-002 | Diseñar modelo de documentos asociados al vehículo (tipo, ruta, fecha vencimiento) | Backend / BD | Equipo | 4h | Alta | Pendiente |
+| SB-003 | Crear tablas en base de datos: vehículo, documentos, tipos_documento | BD | Equipo | 6h | Alta | Pendiente |
+| SB-004 | Implementar entidad Vehículo (clase modelo) | Backend | Equipo | 4h | Alta | Pendiente |
+| SB-005 | Implementar entidad DocumentoVehiculo | Backend | Equipo | 4h | Alta | Pendiente |
+| SB-006 | Crear endpoint API para registrar vehículo | Backend | Equipo | 6h | Alta | Pendiente |
+| SB-007 | Implementar validación de placa única | Backend | Equipo | 3h | Alta | Pendiente |
+| SB-008 | Implementar validación de número de motor único | Backend | Equipo | 3h | Alta | Pendiente |
+| SB-009 | Implementar validación de chasis (VIN) único | Backend | Equipo | 3h | Alta | Pendiente |
+| SB-010 | Implementar validaciones de campos (año, obligatorios, formatos) | Backend | Equipo | 5h | Alta | Pendiente |
+| SB-011 | Implementar lógica de estados (Activo, Inactivo, Pre-registro) | Backend | Equipo | 6h | Alta | Pendiente |
+| SB-012 | Implementar lógica de validación de documentos (vigencia SOAT, técnico-mecánica) | Backend | Equipo | 6h | Alta | Pendiente |
+| SB-013 | Implementar carga de archivos (PDF, imágenes) | Backend | Equipo | 8h | Alta | Pendiente |
+| SB-014 | Validar tamaño y formato de archivos | Backend | Equipo | 3h | Media | Pendiente |
+| SB-015 | Crear formulario de registro de vehículo | Frontend | Equipo | 8h | Alta | Pendiente |
+| SB-016 | Implementar carga de documentos en el frontend | Frontend | Equipo | 6h | Alta | Pendiente |
+| SB-017 | Implementar validaciones en frontend (UX: mensajes, focus en error) | Frontend | Equipo | 5h | Media | Pendiente |
+| SB-018 | Implementar mensajes de error y éxito (según Gherkin) | Frontend | Equipo | 4h | Alta | Pendiente |
+| SB-019 | Implementar opción "Guardar como pre-registro" | Frontend / Backend | Equipo | 4h | Alta | Pendiente |
+| SB-020 | Implementar redirección en caso de placa duplicada | Frontend | Equipo | 3h | Media | Pendiente |
+| SB-021 | Pruebas unitarias de validaciones backend | QA | Equipo | 5h | Alta | Pendiente |
+| SB-022 | Pruebas funcionales basadas en escenarios Gherkin | QA | Equipo | 6h | Alta | Pendiente |
+| SB-023 | Pruebas de carga de archivos | QA | Equipo | 4h | Media | Pendiente |
+| SB-024 | Ajustes y corrección de bugs | General | Equipo | 6h | Alta | Pendiente |
+
